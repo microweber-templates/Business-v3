@@ -94,3 +94,82 @@ body.Business .mw-header-sticky-nav {
     top: 0;
     z-index: 1020;
 }
+
+/* ===== Authored demo content (bespoke home) — biz-* ===== */
+body.Business .biz-wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+body.Business .biz-eyebrow{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#FF5E00;margin-bottom:14px}
+body.Business .biz-btn{display:inline-block;padding:14px 30px;border-radius:40px;font-weight:600;font-size:15px;text-decoration:none;transition:.2s;border:2px solid transparent}
+body.Business .biz-btn-primary{background:#f4a261;color:#1e2838}
+body.Business .biz-btn-primary:hover{background:#FF5E00;color:#fff}
+body.Business .biz-btn-ghost{border-color:#d4d7dc;color:#1e2838}
+body.Business .biz-btn-ghost:hover{border-color:#1e2838}
+body.Business .biz-btn-light{background:#fff;color:#1e2838}
+body.Business .biz-btn-light:hover{background:#f4a261}
+body.Business .biz-head{text-align:center;max-width:680px;margin:0 auto 54px}
+body.Business .biz-head h2{font-size:38px;font-weight:700;color:#1e2838;margin:0 0 14px}
+body.Business .biz-head p{color:#5c636e;font-size:17px;line-height:1.7;margin:0}
+
+/* hero */
+body.Business .biz-hero{padding:80px 0 70px;background:#fbf7f3}
+body.Business .biz-hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+body.Business .biz-hero-copy h1{font-size:52px;line-height:1.08;font-weight:700;color:#1e2838;margin:0 0 20px}
+body.Business .biz-hero-copy p{font-size:18px;line-height:1.7;color:#5c636e;margin:0 0 30px;max-width:520px}
+body.Business .biz-hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+body.Business .biz-hero-media img{width:100%;height:440px;object-fit:cover;border-radius:16px;box-shadow:0 30px 60px -28px rgba(30,40,56,.5)}
+
+/* stats */
+body.Business .biz-stats{background:#1e2838;padding:46px 0}
+body.Business .biz-stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+body.Business .biz-stat strong{display:block;font-size:40px;font-weight:700;color:#f4a261;line-height:1}
+body.Business .biz-stat span{display:block;margin-top:8px;color:#b9bfc9;font-size:14px;letter-spacing:.03em}
+
+/* services */
+body.Business .biz-services{padding:84px 0}
+body.Business .biz-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+body.Business .biz-card{background:#fff;border:1px solid #ececf0;border-radius:16px;padding:38px 32px;transition:.2s}
+body.Business .biz-card:hover{box-shadow:0 24px 48px -30px rgba(30,40,56,.45);transform:translateY(-4px)}
+body.Business .biz-card-ic{width:58px;height:58px;border-radius:14px;background:#fbf0e6;display:flex;align-items:center;justify-content:center;margin-bottom:22px}
+body.Business .biz-card-ic i{font-size:28px;color:#FF5E00}
+body.Business .biz-card h3{font-size:21px;font-weight:600;color:#1e2838;margin:0 0 10px}
+body.Business .biz-card p{color:#5c636e;font-size:15.5px;line-height:1.65;margin:0}
+
+/* case study */
+body.Business .biz-case{padding:40px 0 84px}
+body.Business .biz-case-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+body.Business .biz-case-media img{width:100%;height:420px;object-fit:cover;border-radius:16px}
+body.Business .biz-case-copy h2{font-size:36px;font-weight:700;color:#1e2838;margin:0 0 16px}
+body.Business .biz-case-copy p{color:#5c636e;font-size:16.5px;line-height:1.7;margin:0 0 20px}
+body.Business .biz-ticks{list-style:none;padding:0;margin:0 0 28px}
+body.Business .biz-ticks li{position:relative;padding-left:30px;margin-bottom:12px;color:#1e2838;font-size:15.5px}
+body.Business .biz-ticks li:before{content:"\2713";position:absolute;left:0;top:0;color:#fff;background:#f4a261;width:20px;height:20px;border-radius:50%;font-size:12px;display:flex;align-items:center;justify-content:center}
+
+/* team */
+body.Business .biz-team{padding:40px 0 84px;background:#fbf7f3}
+body.Business .biz-team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+body.Business .biz-member{margin:0}
+body.Business .biz-member img{width:100%;height:300px;object-fit:cover;border-radius:16px}
+body.Business .biz-member figcaption{padding:18px 4px 0}
+body.Business .biz-member figcaption strong{display:block;font-size:18px;color:#1e2838}
+body.Business .biz-member figcaption span{display:block;color:#7a818c;font-size:14px;margin-top:2px}
+
+/* testimonials */
+body.Business .biz-testi{padding:84px 0}
+body.Business .biz-testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+body.Business .biz-quote{margin:0;background:#fff;border:1px solid #ececf0;border-radius:16px;padding:34px 30px}
+body.Business .biz-quote p{font-size:16.5px;line-height:1.65;color:#2b333f;margin:0 0 22px}
+body.Business .biz-quote footer strong{display:block;color:#1e2838;font-size:15.5px}
+body.Business .biz-quote footer span{display:block;color:#7a818c;font-size:13.5px;margin-top:2px}
+
+/* CTA */
+body.Business .biz-cta{background:#1e2838;padding:76px 0}
+body.Business .biz-cta-inner{text-align:center;max-width:640px;margin:0 auto}
+body.Business .biz-cta-inner h2{font-size:36px;font-weight:700;color:#fff;margin:0 0 14px}
+body.Business .biz-cta-inner p{color:#b9bfc9;font-size:17px;margin:0 0 28px}
+
+@media(max-width:860px){
+  body.Business .biz-hero-grid,body.Business .biz-case-grid{grid-template-columns:1fr;gap:34px}
+  body.Business .biz-stats-grid{grid-template-columns:repeat(2,1fr);gap:30px}
+  body.Business .biz-cards,body.Business .biz-team-grid,body.Business .biz-testi-grid{grid-template-columns:1fr}
+  body.Business .biz-hero-copy h1{font-size:38px}
+  body.Business .biz-head h2{font-size:30px}
+}

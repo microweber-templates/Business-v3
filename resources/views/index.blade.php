@@ -23,7 +23,7 @@ description: Home
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&display=swap">
     <link rel="stylesheet" href="{{ asset('packages/microweber-css-framework-bootstrap/css/mw-framework.css') }}" type="text/css">
     <link rel="stylesheet" href="{{ template_asset('design-styles/design-vars.css') }}">
-    <link rel="stylesheet" href="{{ template_asset('css/business.css') }}?v=biz1">
+    <link rel="stylesheet" href="{{ template_asset('css/business.css') }}?v=biz2">
     <link rel="stylesheet" href="/vendor/microweber-packages/frontend-assets-libs/mw-icons-mind/line/style.css">
     <link rel="stylesheet" href="/vendor/microweber-packages/frontend-assets-libs/mdi/css/materialdesignicons.min.css">
 </head>
