@@ -1,0 +1,11 @@
+{
+    "name": "Business",
+    "alias": "business",
+    "description": "Business \u2014 a thin child of the Base template.",
+    "keywords": [],
+    "priority": 100,
+    "providers": [
+        "Templates\\Business\\Providers\\BusinessTemplateServiceProvider"
+    ],
+    "files": []
+}
